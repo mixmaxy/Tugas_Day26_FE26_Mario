@@ -1,0 +1,129 @@
+.ctaSection {
+  margin: 0 auto;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 640px) {
+  .ctaSection {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ctaSection {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.ctaBox {
+  border-radius: 1.5rem;
+  background-color: #2c1810;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .ctaBox {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ctaBox {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+.ctaTitle {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+@media (min-width: 640px) {
+  .ctaTitle {
+    font-size: 1.875rem;
+  }
+}
+
+.ctaDescription {
+  margin: 0 auto;
+  margin-top: 0.75rem;
+  max-width: 28rem;
+  color: #e8dfd0;
+}
+
+.ctaForm {
+  margin: 0 auto;
+  margin-top: 2rem;
+  display: flex;
+  max-width: 28rem;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .ctaForm {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+}
+
+.ctaInput {
+  min-width: 0;
+  flex: 1;
+  border-radius: 9999px;
+  border: 1px solid #e8dfd0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background-color: transparent;
+  color: #f5f0e8;
+  transition-property: border-color, box-shadow;
+  transition-duration: 200ms;
+}
+
+.ctaInput::placeholder {
+  color: #8b7355;
+}
+
+.ctaInput:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px #f5f0e8;
+  border-color: #f5f0e8;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition-property: background-color;
+  transition-duration: 200ms;
+  background-color: #c4a77d;
+  color: #2c1810;
+}
+
+.ctaButton:hover {
+  background-color: #a67b5b;
+}

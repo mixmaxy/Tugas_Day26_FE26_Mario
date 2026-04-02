@@ -1,0 +1,46 @@
+.testimonialSection {
+  background-color: rgba(232, 223, 208, 0.6);
+}
+
+.testimonialContainer {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .testimonialContainer {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonialContainer {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.testimonialQuote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  font-style: italic;
+  color: #2c1810;
+}
+
+@media (min-width: 640px) {
+  .testimonialQuote {
+    font-size: 1.875rem;
+  }
+}
+
+.testimonialAuthor {
+  margin-top: 1rem;
+  color: #5d4e37;
+}

@@ -1,0 +1,129 @@
+.heroSection {
+  position: relative;
+  overflow: hidden;
+  background-color: #2c1810;
+}
+
+.heroBackground {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+}
+
+.heroBackgroundImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.heroContent {
+  position: relative;
+  margin: 0 auto;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 640px) {
+  .heroContent {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroContent {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+}
+
+.heroText {
+  max-width: 42rem;
+}
+
+.heroLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #c4a77d;
+}
+
+.heroTitle {
+  margin-top: 0.5rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: white;
+  line-height: 1;
+}
+
+@media (min-width: 640px) {
+  .heroTitle {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroTitle {
+    font-size: 3.75rem;
+  }
+}
+
+.heroDescription {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  color: #e8dfd0;
+  line-height: 1.5;
+}
+
+.heroButtons {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.heroButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition-property: background-color, color;
+  transition-duration: 200ms;
+  text-decoration: none;
+}
+
+.heroPrimary {
+  background-color: #c4a77d;
+  color: #2c1810;
+}
+
+.heroPrimary:hover {
+  background-color: #a67b5b;
+}
+
+.heroSecondary {
+  border: 2px solid #c4a77d;
+  color: #c4a77d;
+}
+
+.heroSecondary:hover {
+  background-color: #c4a77d;
+  color: #2c1810;
+}
